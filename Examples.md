@@ -1,1 +1,1 @@
-php script to curl the endpoint
+[php script to curl the endpoint](Php-Script-to-curl-the-endpoint)
