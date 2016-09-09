@@ -1,6 +1,5 @@
 Given the following signature authentication class:
 
-`
     class MyAPISignatureAuthentication(SignatureAuthentication):
         # The HTTP header used to pass the consumer key ID.
         # Defaults to 'X-Api-Key'.
@@ -16,7 +15,6 @@ Given the following signature authentication class:
             except Client.DoesNotExist:
                 return None
 
-`
 
 the following php script can perform a valid request:
 
