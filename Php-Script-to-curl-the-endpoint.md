@@ -18,7 +18,6 @@ Given the following signature authentication class:
 
 the following php script can perform a valid request:
 
-`
     <?php
 
     $Sig = base64_encode(hash_hmac('sha256', 'date: "Fri, 09 Sep 2016 15:39:05 GMT"', 'SECRET', true));
@@ -48,8 +47,6 @@ the following php script can perform a valid request:
     print  $server_output ;
 
     ?>
-
-`
 
 __Notice this line:__
 
