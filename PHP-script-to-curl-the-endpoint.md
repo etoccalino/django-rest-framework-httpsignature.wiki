@@ -27,7 +27,7 @@ the following php script can perform a valid request:
 
     $ch = curl_init();
 
-    curl_setopt($ch, CURLOPT_URL,"http://localhost:8000/api/v1/newsletter/subscriberslist/");
+    curl_setopt($ch, CURLOPT_URL,"http://localhost:8000/api/v1/path/");
     curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
 
     $headers = [
