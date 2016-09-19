@@ -23,7 +23,7 @@ the following php script can perform a valid request:
     define('API_KEY', 'MY_API_KEY');
     define('SECRET_KEY', 'MY_SECRET_KEY');
 
-    $Sig = base64_encode(hash_hmac('sha256', 'date: "'.date('r').'"', SECRET_KEY, true));
+    $Sig = base64_encode(hash_hmac('sha256', 'date: "'.gmdate('D, d M Y H:i:s T').'"', SECRET_KEY, true));
 
     $ch = curl_init();
 
@@ -35,8 +35,8 @@ the following php script can perform a valid request:
         'Accept-Encoding: gzip, deflate',
         'Cache-Control: no-cache',
         'Content-Type: application/json; charset=utf-8',
-        'Host: http://localhost:8000',
-        'Date: "'.date('r').'"',
+        'Host: localhost',
+        'Date: "'.gmdate('D, d M Y H:i:s T').'"',
         'X-Api-Key: '.API_KEY,
         'Authorization: Signature keyId="'.API_KEY.'",algorithm="hmac-sha256",headers="date",signature="'.$Sig.'"'
     ];
